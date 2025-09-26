@@ -1,4 +1,3 @@
-
 package edu.bsu.CS222;
 import java.io.IOException;
 import java.net.URI;
@@ -6,6 +5,8 @@ import java.net.URISyntaxException;
 import java.net.URLConnection;
 import java.net.URLEncoder;
 import java.nio.charset.Charset;
+
+//Incorporated a lot from demo
 
 public class WikipediaConnection {
 
@@ -15,7 +16,7 @@ public class WikipediaConnection {
         printRawJson(jsonData);
     }
 
-    private static URLConnection connectToWikipedia() throws IOException, URISyntaxException {
+    protected static URLConnection connectToWikipedia() throws IOException, URISyntaxException {
         String encodedUrlString = "https://en.wikipedia.org/w/api.php?action=query&format=json&prop=revisions&titles=" +
                 URLEncoder.encode("LeBron", Charset.defaultCharset()) +
                 "&rvprop=timestamp" + URLEncoder.encode("|",Charset.defaultCharset()) + "user&rvlimit=4&redirects";

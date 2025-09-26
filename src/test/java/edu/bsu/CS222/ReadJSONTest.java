@@ -10,11 +10,14 @@ import net.minidev.json.JSONArray;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
 
+//This class accesses json and helps with revisions
+
 public class ReadJSONTest {
 
     @Test
     public void testAccessToJsonFile() throws IOException {
-        String jsonData = readSampleFileAsString();
+        String jsonData;
+        jsonData = readSampleFileAsString();
         Assertions.assertNotNull(jsonData);
     }
 
